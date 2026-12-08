@@ -7,6 +7,10 @@ import android.widget.Toast;
 import android.content.Intent;
 
 public class MainActivity extends Activity {
+    static final int[] TOPIC_LABELS = {
+            R.string.facilities, R.string.events, R.string.clubs, R.string.support
+    };
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -30,8 +34,7 @@ public class MainActivity extends Activity {
     }
 
     private void showTopic(int topicIndex) {
-        int[] labels = {R.string.facilities, R.string.events, R.string.clubs, R.string.support};
-        Toast.makeText(this, getString(R.string.topic_clicked, getString(labels[topicIndex])),
+        Toast.makeText(this, getString(R.string.topic_clicked, getString(TOPIC_LABELS[topicIndex])),
                 Toast.LENGTH_SHORT).show();
         Intent intent = new Intent(this, DetailActivity.class);
         intent.putExtra(DetailActivity.EXTRA_TOPIC_INDEX, topicIndex);
