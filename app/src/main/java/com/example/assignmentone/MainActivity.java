@@ -1,13 +1,14 @@
 package com.example.assignmentone;
 
 import android.app.Activity;
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Toast;
-import android.content.Intent;
 
 public class MainActivity extends Activity {
-    static final int[] TOPIC_LABELS = {
+    // Keep these labels in the same order as the entries in arrays.xml.
+    private static final int[] TOPIC_LABELS = {
             R.string.facilities, R.string.events, R.string.clubs, R.string.support
     };
 
@@ -33,8 +34,12 @@ public class MainActivity extends Activity {
         showTopic(3);
     }
 
+    static int topicLabel(int topicIndex) {
+        return TOPIC_LABELS[topicIndex];
+    }
+
     private void showTopic(int topicIndex) {
-        Toast.makeText(this, getString(R.string.topic_clicked, getString(TOPIC_LABELS[topicIndex])),
+        Toast.makeText(this, getString(R.string.topic_clicked, getString(topicLabel(topicIndex))),
                 Toast.LENGTH_SHORT).show();
         Intent intent = new Intent(this, DetailActivity.class);
         intent.putExtra(DetailActivity.EXTRA_TOPIC_INDEX, topicIndex);

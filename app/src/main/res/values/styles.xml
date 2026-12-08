@@ -1,9 +1,10 @@
 <resources>
-    <style name="Theme.AssignmentOne" parent="android:style/Theme.Material.Light.NoActionBar">
+    <style name="Theme.AssignmentOne.Base" parent="android:style/Theme.Material.Light.NoActionBar">
         <item name="android:windowLightStatusBar">true</item>
         <item name="android:statusBarColor">#FFF9FE</item>
-        <item name="android:navigationBarColor">#FFF9FE</item>
-        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+
         <item name="android:windowBackground">#FFF9FE</item>
     </style>
+    <style name="Theme.AssignmentOne" parent="Theme.AssignmentOne.Base" />
 </resources>
