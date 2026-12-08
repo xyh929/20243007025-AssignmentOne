@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.AssignmentOne" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#FFF9FE</item>
+        <item name="android:navigationBarColor">#FFF9FE</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#FFF9FE</item>
+    </style>
+</resources>
