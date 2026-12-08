@@ -4,6 +4,7 @@ import android.app.Activity;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Toast;
+import android.content.Intent;
 
 public class MainActivity extends Activity {
     @Override
@@ -32,5 +33,8 @@ public class MainActivity extends Activity {
         int[] labels = {R.string.facilities, R.string.events, R.string.clubs, R.string.support};
         Toast.makeText(this, getString(R.string.topic_clicked, getString(labels[topicIndex])),
                 Toast.LENGTH_SHORT).show();
+        Intent intent = new Intent(this, DetailActivity.class);
+        intent.putExtra(DetailActivity.EXTRA_TOPIC_INDEX, topicIndex);
+        startActivity(intent);
     }
 }

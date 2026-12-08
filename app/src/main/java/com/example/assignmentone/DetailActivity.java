@@ -4,6 +4,8 @@ import android.app.Activity;
 import android.os.Bundle;
 
 public class DetailActivity extends Activity {
+    static final String EXTRA_TOPIC_INDEX = "com.example.assignmentone.TOPIC_INDEX";
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
