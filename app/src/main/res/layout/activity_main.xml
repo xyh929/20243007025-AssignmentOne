@@ -13,6 +13,10 @@
             android:importantForAccessibility="no"
             android:scaleType="centerCrop"
             android:src="@drawable/img_main_banner" />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/banner_scrim" />
 
         <TextView
             android:layout_width="match_parent"
@@ -27,7 +31,7 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:orientation="vertical">
+        android:orientation="vertical" android:background="@color/green">
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -46,7 +50,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="0dp"
                     android:layout_weight="1"
-                    android:background="#D4D4D4"
+                    android:background="@drawable/topic_button_selector"
                     android:contentDescription="@string/facilities"
                     android:scaleType="fitCenter"
                     android:src="@drawable/img_btn_facilities" />
@@ -57,7 +61,7 @@
                     android:importantForAccessibility="no"
                     android:text="@string/facilities"
                     android:textAppearance="?android:attr/textAppearanceSmall"
-                    android:textColor="@android:color/black" />
+                    android:textColor="@android:color/white" />
             </LinearLayout>
 
             <LinearLayout
@@ -71,7 +75,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="0dp"
                     android:layout_weight="1"
-                    android:background="#D4D4D4"
+                    android:background="@drawable/topic_button_selector"
                     android:contentDescription="@string/events"
                     android:scaleType="fitCenter"
                     android:src="@drawable/img_btn_events" />
@@ -82,7 +86,7 @@
                     android:importantForAccessibility="no"
                     android:text="@string/events"
                     android:textAppearance="?android:attr/textAppearanceSmall"
-                    android:textColor="@android:color/black" />
+                    android:textColor="@android:color/white" />
             </LinearLayout>
         </LinearLayout>
 
@@ -103,7 +107,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="0dp"
                     android:layout_weight="1"
-                    android:background="#D4D4D4"
+                    android:background="@drawable/topic_button_selector"
                     android:contentDescription="@string/clubs"
                     android:scaleType="fitCenter"
                     android:src="@drawable/img_btn_clubs" />
@@ -114,7 +118,7 @@
                     android:importantForAccessibility="no"
                     android:text="@string/clubs"
                     android:textAppearance="?android:attr/textAppearanceSmall"
-                    android:textColor="@android:color/black" />
+                    android:textColor="@android:color/white" />
             </LinearLayout>
 
             <LinearLayout
@@ -128,7 +132,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="0dp"
                     android:layout_weight="1"
-                    android:background="#D4D4D4"
+                    android:background="@drawable/topic_button_selector"
                     android:contentDescription="@string/support"
                     android:scaleType="fitCenter"
                     android:src="@drawable/img_btn_support" />
@@ -139,7 +143,7 @@
                     android:importantForAccessibility="no"
                     android:text="@string/support"
                     android:textAppearance="?android:attr/textAppearanceSmall"
-                    android:textColor="@android:color/black" />
+                    android:textColor="@android:color/white" />
             </LinearLayout>
         </LinearLayout>
     </LinearLayout>
